@@ -1,0 +1,22 @@
+{
+  "$schema": "node_modules/wrangler/config-schema.json",
+  "name": "co-workers",
+  "main": "src/index.ts",
+  "compatibility_date": "2026-04-21",
+  "observability": {
+    "enabled": true
+  },
+  "upload_source_maps": true,
+  "compatibility_flags": [
+    "nodejs_compat"
+  ],
+  "r2_buckets": [
+    {
+      "binding": "FILES",
+      "bucket_name": "fatih-filehub"
+    }
+  ],
+  "vars": {
+  "PUBLIC_BASE_URL": "https://co-workers.m-alfatihgithub.workers.dev"
+  }
+}
